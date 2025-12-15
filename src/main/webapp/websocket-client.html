@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Chat - Websockets</title>
+    <script src="js/text-chat.js"></script>
+</head>
+<body onload="init()">
+<h1>Text Chat - Bài 2</h1>
+<div id="messages" style="height: 200px; overflow: auto; border: 1px solid #ccc; padding: 10px;"></div>
+<hr>
+<input id="message" placeholder="Nhập tin nhắn..." onkeydown="if(event.key === 'Enter') send()">
+<button onclick="send()">Send</button>
+</body>
+</html>

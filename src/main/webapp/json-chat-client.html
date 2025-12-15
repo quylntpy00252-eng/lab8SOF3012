@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>JSON Chat - Bài 4</title>
+    <script src="js/json-chat.js"></script>
+    <style>
+        #messages {
+            height: 200px;
+            overflow: auto;
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .system-msg { color: #007bff; font-style: italic; }
+        .chat-msg { margin: 0; padding: 2px 0; }
+    </style>
+</head>
+<body onload="init()">
+<h1>JSON Chat - Bài 4</h1>
+<div id="messages"></div>
+<hr>
+<b id="client-count"></b>
+<hr>
+<input id="message" placeholder="Nhập tin nhắn..." onkeydown="if(event.key === 'Enter') send()">
+<button onclick="send()">Send</button>
+</body>
+</html>
